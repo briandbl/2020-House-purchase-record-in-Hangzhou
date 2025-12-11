@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Retail AI Learning Platform</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <div>
+        <p class="eyebrow">Applied Learning</p>
+        <h1>Retail AI Platform</h1>
+        <p class="lede">
+          Guided learning paths, industry datasets, and hands-on labs to turn AI strategy
+          into measurable store, merchandising, and loyalty impact.
+        </p>
+        <div class="cta-row">
+          <button id="bookDemo">Book a Cohort</button>
+          <button class="secondary" id="viewTracks">Explore Tracks</button>
+        </div>
+      </div>
+      <div class="hero-card">
+        <h2>Launch Timeline</h2>
+        <ul>
+          <li><span>Week 0-2</span>MVP site + foundational curriculum</li>
+          <li><span>Week 3-6</span>Lab sandboxes + cohort toolkit</li>
+          <li><span>Week 7-10</span>Assessments + LMS integrations</li>
+        </ul>
+      </div>
+    </header>
+
+    <main>
+      <section>
+        <h2>Learning Tracks</h2>
+        <div id="trackList" class="card-grid"></div>
+      </section>
+
+      <section>
+        <h2>Datasets & Labs</h2>
+        <div class="split">
+          <div>
+            <h3>Datasets</h3>
+            <ul id="datasetList"></ul>
+          </div>
+          <div>
+            <h3>Lab Highlights</h3>
+            <ul id="labList"></ul>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <h2>Platform Pillars</h2>
+        <div class="pillars">
+          <article>
+            <h3>Guided Pathways</h3>
+            <p>Role-based journeys with live facilitation, office hours, and readiness checkpoints.</p>
+          </article>
+          <article>
+            <h3>Hands-on Sandboxes</h3>
+            <p>Managed notebooks, retail datasets, and deployable reference models.</p>
+          </article>
+          <article>
+            <h3>Adoption Analytics</h3>
+            <p>Track module completion, assessment scores, and ROI hypotheses in one dashboard.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="contact">
+        <h2>Ready to Pilot?</h2>
+        <p>Share your goals and we will assemble a tailored retail AI cohort.</p>
+        <form id="contactForm">
+          <label>
+            Company
+            <input type="text" name="company" required />
+          </label>
+          <label>
+            Primary Goal
+            <input type="text" name="goal" required />
+          </label>
+          <label>
+            Email
+            <input type="email" name="email" required />
+          </label>
+          <button type="submit">Submit</button>
+          <p id="formStatus" role="status"></p>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <small>© 2025 Retail AI Platform · Cohort-based enablement for modern commerce</small>
+    </footer>
+
+    <script src="main.js" type="module"></script>
+  </body>
+</html>
