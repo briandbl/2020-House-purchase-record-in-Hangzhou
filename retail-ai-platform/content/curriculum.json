@@ -1,0 +1,163 @@
+{
+  "version": "0.1.0",
+  "tracks": [
+    {
+      "id": "foundations",
+      "title": "Retail AI Foundations",
+      "duration_weeks": 2,
+      "audience": ["Strategy & Innovation", "Ops Leadership", "Data Partners"],
+      "description": "Baseline literacy on data strategy, responsible AI, and core retail KPIs impacted by machine learning.",
+      "modules": [
+        {
+          "title": "AI Value Frames for Retail",
+          "outcomes": [
+            "Identify top AI value pools across merchandising, stores, and marketing",
+            "Translate lagging KPIs into leading indicators for AI pilots"
+          ],
+          "lab": {
+            "name": "AI Opportunity Radar",
+            "tooling": "FigJam template + executive briefing canvas",
+            "dataset": "KPI Benchmark Library"
+          }
+        },
+        {
+          "title": "Data Foundations & Governance",
+          "outcomes": [
+            "Map retail data domains to core AI use cases",
+            "Define governance checkpoints for responsible AI"
+          ],
+          "lab": {
+            "name": "Data Readiness Heatmap",
+            "tooling": "Notebook + scoring rubric",
+            "dataset": "Data Catalog Snapshot"
+          }
+        }
+      ]
+    },
+    {
+      "id": "store-operations",
+      "title": "Store Operations & Computer Vision",
+      "duration_weeks": 3,
+      "audience": ["Store Ops", "Loss Prevention", "CX"],
+      "description": "Computer vision, labor optimization, and shrink management playbooks with hands-on labs.",
+      "modules": [
+        {
+          "title": "Shelf Intelligence with CV",
+          "outcomes": [
+            "Label on-shelf availability scenarios",
+            "Deploy a lightweight detection model with human-in-the-loop review"
+          ],
+          "lab": {
+            "name": "On-Shelf Availability Lab",
+            "tooling": "Jupyter + PyTorch",
+            "dataset": "Planogram Image Set"
+          }
+        },
+        {
+          "title": "Labor & Task Optimization",
+          "outcomes": [
+            "Forecast foot traffic using historical POS + weather",
+            "Generate compliance-friendly labor schedules"
+          ],
+          "lab": {
+            "name": "Predictive Scheduling Lab",
+            "tooling": "Jupyter + Prophet",
+            "dataset": "Footfall Time Series"
+          }
+        }
+      ]
+    },
+    {
+      "id": "merchandising",
+      "title": "Merchandising, Supply, and Pricing",
+      "duration_weeks": 4,
+      "audience": ["Merchandising", "Supply Chain", "Finance"],
+      "description": "Demand forecasting, assortment planning, and price experimentation at enterprise scale.",
+      "modules": [
+        {
+          "title": "Demand Forecasting Patterns",
+          "outcomes": [
+            "Select the right forecasting architecture by SKU velocity",
+            "Quantify forecast accuracy vs business impact"
+          ],
+          "lab": {
+            "name": "Multi-Horizon Forecast Lab",
+            "tooling": "Jupyter + GluonTS",
+            "dataset": "SKU-Store-Week Dataset"
+          }
+        },
+        {
+          "title": "Assortment & Promotion Optimization",
+          "outcomes": [
+            "Use uplift models to compare promo scenarios",
+            "Prioritize tests based on contribution margin"
+          ],
+          "lab": {
+            "name": "Promo Lift Lab",
+            "tooling": "Notebooks + causal inference starter kit",
+            "dataset": "Promo Experiment Table"
+          }
+        }
+      ]
+    }
+  ],
+  "labs": [
+    {
+      "name": "AI Opportunity Radar",
+      "track": "Retail AI Foundations",
+      "tooling": "FigJam + executive brief canvas"
+    },
+    {
+      "name": "On-Shelf Availability Lab",
+      "track": "Store Operations & Computer Vision",
+      "tooling": "Jupyter + PyTorch"
+    },
+    {
+      "name": "Predictive Scheduling Lab",
+      "track": "Store Operations & Computer Vision",
+      "tooling": "Jupyter + Prophet"
+    },
+    {
+      "name": "Multi-Horizon Forecast Lab",
+      "track": "Merchandising, Supply, and Pricing",
+      "tooling": "Jupyter + GluonTS"
+    },
+    {
+      "name": "Promo Lift Lab",
+      "track": "Merchandising, Supply, and Pricing",
+      "tooling": "Notebook + causal inference starter kit"
+    }
+  ],
+  "datasets": [
+    {
+      "name": "Omnichannel Transactions",
+      "size": "250k rows",
+      "schema": ["order_id", "channel", "sku", "units", "net_sales", "promo_flag", "date"],
+      "refresh": "Weekly synthetic refresh"
+    },
+    {
+      "name": "Planogram Image Set",
+      "size": "20GB",
+      "schema": ["image_id", "category", "store_type", "label_mask"],
+      "refresh": "Monthly crowd-labeled batch"
+    },
+    {
+      "name": "Footfall Time Series",
+      "size": "5 years",
+      "schema": ["store_id", "timestamp", "traffic", "weather_code"],
+      "refresh": "Daily"
+    }
+  ],
+  "assessments": [
+    {
+      "name": "Retail AI Literacy Quiz",
+      "type": "multiple-choice",
+      "passing_score": 80
+    },
+    {
+      "name": "Applied Lab Rubric",
+      "type": "project",
+      "passing_score": "Meets all mandatory acceptance criteria"
+    }
+  ]
+}

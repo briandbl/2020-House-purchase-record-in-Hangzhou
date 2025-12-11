@@ -1,3 +1,16 @@
+# Retail AI Learning Platform
+
+This repository now hosts the first version of a learning platform tailored to retail enterprises that want to build core AI capabilities. The new assets live under `retail-ai-platform/` and include:
+
+- Strategic overview and roadmap (`retail-ai-platform/README.md`)
+- Curriculum + dataset manifests (`retail-ai-platform/content/`)
+- Cohort and data architecture docs (`retail-ai-platform/docs/`)
+- A lightweight static experience prototype (`retail-ai-platform/site/`)
+
+Feel free to explore the historical house-purchase journal below.
+
+---
+
 ~~# 2020-House-purchase-record-in-Hangzhou~~
 # 2020 杭州买房记录
 
